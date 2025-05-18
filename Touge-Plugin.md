@@ -2,7 +2,7 @@ Touge Plugin is a plugin for Assetto Corsa servers that enables touge racing wit
 
 # Installation
 - **Download the plugin**  
-    [Click here to download the plugin for AssettoServer v0.0.55-pre26.](https://github.com/EricManintveld/TougePlugin/releases/tag/v0.0.55-pre26-touge-v0.0.1). The plugin for AssettoServer v0.0.55-pre25 is available [here](https://github.com/EricManintveld/TougePlugin/wiki/Downloads).
+    [Click here to download the plugin for AssettoServer v0.0.55-pre26.](https://github.com/EricManintveld/TougePlugin/releases/tag/v0.0.55-pre26-touge-v0.0.1). The AssettoServer v0.0.55-pre25 version is available [here](https://github.com/EricManintveld/TougePlugin/wiki/Downloads).
 - **Extract it**  
     Place the contents into your server's `plugins` directory.
 - **Run your server once**  
