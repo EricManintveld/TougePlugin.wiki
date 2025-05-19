@@ -1,5 +1,7 @@
 Touge Plugin is a plugin for Assetto Corsa servers that enables touge racing with an elo system and automatic enforcement of touge rules. Designed for competitive head-to-head driving. Find some live example servers running the plugin [here](https://assetto.scratchedclan.nl/servers).
 
+_Note that the plugin currently only works on tracks that have a defined start and endpoint for timings. (Meaning you should be able to see your laptimes in Assetto Corsa.) The plugin uses these points for determining the course._
+
 # Installation
 - **Download the plugin**  
     [Click here to download the plugin for AssettoServer v0.0.55-pre26.](https://github.com/EricManintveld/TougePlugin/releases/tag/v0.0.55-pre26-touge-v0.0.1). v0.0.55-pre25 version is available [here](https://github.com/EricManintveld/TougePlugin/wiki/Downloads).
