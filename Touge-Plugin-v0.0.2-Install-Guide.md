@@ -126,7 +126,7 @@ CarPerformanceRatings:
 #### `RuleSetType`
 **Type:** `string`  
 **Options:** `BattleStage`, `CatAndMouse`  
-**Description:** Defines the ruleset used for touge sessions. Find a more detailed description of the different rulesets here.  
+**Description:** Defines the ruleset used for touge sessions. Find a more detailed description of the different rulesets [here](https://github.com/EricManintveld/TougePlugin/wiki/Rulesets-Explained).  
 **Purpose:** Allows switching between different gameplay styles.  
 **Constraints:** Must be one of the specified options.
 
