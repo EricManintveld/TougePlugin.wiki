@@ -196,9 +196,9 @@ postgresqlConnectionString: "Host={IP/URL};Port={Port};Username={Username};Passw
 
 #### `SteamAPIKey`
 **Type:** `string`  
-**Description:** Your Steam API key for loading player avatars. **Not required**. You can find your Steam API key [here](https://steamcommunity.com/dev/apikey).  
-**Constraints:** **Keep this value private**—never share it publicly.  
-**Purpose:** Used for integrating with Steam services.
+**Description:** Your Steam API key. **Not required**. You can find your Steam API key [here](https://steamcommunity.com/dev/apikey).  
+**Constraints:** **Keep this value private**, never share it publicly.  
+**Purpose:** Used for for loading player avatars through Steam.
 
 ## Discord
 If you have any questions, feel free to reach out to me through [Discord](https://discord.gg/z22Pcsy3df).
